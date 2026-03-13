@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Birthday Surprise For Abdullah</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- START SCREEN -->
+
+    <div id="start">
+
+        <h1>🎁 A Cute Surprise For Abdullah</h1>
+
+        <p>Click to open your birthday surprise</p>
+
+        <button onclick="startSurprise()">Open</button>
+
+    </div>
+
+
+    <!-- PARTY SCREEN -->
+
+    <div id="party" class="hidden">
+
+        <h1>🎉 Happy Birthday Abdullah 🎉</h1>
+
+        <div class="confetti"></div>
+
+        <div class="balloons">
+            🎈 🎈 🎈 🎈 🎈
+        </div>
+
+        <button onclick="showCake()">Next</button>
+
+    </div>
+
+
+    <!-- CAKE SCREEN -->
+
+    <div id="cakeSection" class="hidden">
+
+        <h2>Blow The Candles 🕯</h2>
+
+        <div class="cake">🎂</div>
+
+        <button onclick="blowCandles()">Blow Candles</button>
+
+    </div>
+
+
+    <!-- ENVELOPE -->
+
+    <div id="envelopeSection" class="hidden">
+
+        <h2>A Special Letter For You 💌</h2>
+
+        <div class="envelope">💌</div>
+
+        <button onclick="openEnvelope()">Open Envelope</button>
+
+    </div>
+
+
+    <!-- CARD -->
+
+    <div id="cardSection" class="hidden">
+
+        <div class="card">
+
+            <h1>Happy Birthday Abdullah 🎂</h1>
+
+            <p>
+
+                Dear Abdullah,
+
+                Even though our friendship started only a few days ago,
+                it already feels really special and meaningful.
+
+                Sometimes the best friendships start unexpectedly and
+                slowly become something beautiful.
+
+                In these few days I noticed that you are kind,
+                fun to talk with and someone who can easily
+                make people smile.
+
+                I hope this birthday brings you happiness,
+                success, laughter and many wonderful moments.
+
+                May this year be full of new adventures,
+                great achievements and beautiful memories.
+
+                And I hope our friendship keeps growing
+                stronger with time.
+
+                Stay happy, stay blessed and always keep smiling.
+
+                Once again,
+
+                Happy Birthday Abdullah 🎉
+
+            </p>
+
+            <button onclick="showGift()">Final Surprise</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- GIFT -->
+
+    <div id="giftSection" class="hidden">
+
+        <h1>Your Gift 🎁</h1>
+
+        <div class="giftBox" onclick="openGift()">🎁</div>
+
+        <p id="giftText" class="hidden">
+            ✨ A glowing friendship star for you Abdullah ⭐
+        </p>
+
+    </div>
+
+
+    <audio id="music">
+
+        <source src="https://www2.cs.uic.edu/~i101/SoundFiles/HappyBirthday.mid">
+
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
